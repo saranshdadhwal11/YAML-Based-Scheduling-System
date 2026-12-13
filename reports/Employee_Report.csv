@@ -1,0 +1,1001 @@
+﻿id,name,department,salary
+1,Rahul,IT,35000.0
+2,Priya,HR,40000.0
+3,Aman,Finance,30000.0
+4,Neha,IT,45000.0
+7,Aarohi Reddy,HR,56000.0
+9,Karan Saini,Sales,111000.0
+10,Tanvi Agarwal,Marketing,36000.0
+11,Aditya Patel,Operations,79000.0
+14,Pooja Kapoor,Research,89000.0
+16,Manya Verma,IT,50000.0
+17,Reyansh Chauhan,HR,78000.0
+18,Aadhya Nair,Finance,82000.0
+19,Kavya Gupta,Sales,60000.0
+20,Aman Mishra,Marketing,45000.0
+21,Nisha Tiwari,Operations,68000.0
+22,Aarav Joshi,Customer Support,44000.0
+23,Shaurya Das,Engineering,68000.0
+24,Aarohi Sharma,Research,36000.0
+25,Isha Thakur,Administration,37000.0
+26,Karan Reddy,IT,69000.0
+27,Tanvi Kumar,HR,58000.0
+28,Aditya Saini,Finance,118000.0
+29,Kabir Agarwal,Sales,93000.0
+30,Priya Patel,Marketing,73000.0
+31,Rahul Bansal,Operations,95000.0
+32,Nikhil Pandey,Customer Support,105000.0
+33,Pari Kapoor,Engineering,71000.0
+34,Krishna Shah,Research,49000.0
+35,Aadhya Verma,Administration,30000.0
+36,Kavya Chauhan,IT,62000.0
+37,Aman Nair,HR,54000.0
+38,Nisha Gupta,Finance,73000.0
+39,Aarav Arora,Sales,83000.0
+40,Shaurya Saxena,Marketing,45000.0
+41,Aarohi Joshi,Operations,70000.0
+42,Isha Das,Customer Support,110000.0
+43,Karan Sharma,Engineering,114000.0
+44,Ira Thakur,Research,102000.0
+45,Arjun Reddy,Administration,93000.0
+46,Ananya Kumar,IT,45000.0
+47,Neha Saini,HR,73000.0
+48,Rahul Agarwal,Finance,106000.0
+49,Nikhil Patel,Sales,53000.0
+50,Pari Bansal,Marketing,32000.0
+51,Krishna Pandey,Operations,29000.0
+52,Aadhya Kapoor,Customer Support,76000.0
+53,Kavya Shah,Engineering,33000.0
+54,Aman Verma,Research,97000.0
+55,Nisha Chauhan,Administration,52000.0
+56,Aarav Kulkarni,IT,75000.0
+57,Atharv Malhotra,HR,43000.0
+58,Anika Arora,Finance,42000.0
+59,Simran Saxena,Sales,120000.0
+60,Akash Joshi,Marketing,93000.0
+61,Ira Das,Operations,120000.0
+62,Arjun Sharma,Customer Support,79000.0
+63,Ananya Thakur,Engineering,76000.0
+64,Neha Reddy,Research,53000.0
+65,Rahul Kumar,Administration,90000.0
+66,Nikhil Saini,IT,36000.0
+67,Pari Agarwal,HR,39000.0
+68,Krishna Patel,Finance,105000.0
+69,Aadhya Bansal,Sales,112000.0
+70,Meera Pandey,Marketing,101000.0
+71,Vikas Kapoor,Operations,74000.0
+72,Anjali Shah,Customer Support,101000.0
+73,Vivaan Singh,Engineering,92000.0
+74,Atharv Rana,Research,95000.0
+75,Anika Kulkarni,Administration,112000.0
+76,Simran Malhotra,IT,112000.0
+77,Akash Arora,HR,59000.0
+78,Ira Saxena,Finance,39000.0
+79,Arjun Joshi,Sales,80000.0
+80,Ananya Das,Marketing,83000.0
+81,Neha Sharma,Operations,117000.0
+82,Rahul Thakur,Customer Support,89000.0
+83,Sneha Reddy,Engineering,89000.0
+84,Navya Kumar,Research,105000.0
+85,Ishaan Saini,Administration,106000.0
+86,Saanvi Agarwal,IT,102000.0
+87,Meera Patel,HR,44000.0
+88,Vikas Bansal,Finance,45000.0
+89,Anjali Pandey,Sales,92000.0
+90,Vivaan Yadav,Marketing,101000.0
+91,Atharv Chopra,Operations,87000.0
+92,Anika Singh,Customer Support,39000.0
+93,Simran Rana,Engineering,64000.0
+94,Akash Kulkarni,Research,32000.0
+95,Ira Malhotra,Administration,97000.0
+96,Reyansh Arora,IT,35000.0
+97,Diya Saxena,HR,33000.0
+98,Riya Joshi,Finance,41000.0
+99,Rohan Das,Sales,109000.0
+100,Sneha Sharma,Marketing,95000.0
+101,Navya Thakur,Operations,58000.0
+102,Ishaan Reddy,Customer Support,102000.0
+103,Saanvi Kumar,Engineering,52000.0
+104,Meera Saini,Research,118000.0
+105,Vikas Agarwal,Administration,116000.0
+106,Anjali Patel,IT,76000.0
+107,Vivaan Gill,HR,81000.0
+108,Atharv Goyal,Finance,82000.0
+109,Priya Yadav,Sales,56000.0
+110,Pooja Chopra,Marketing,33000.0
+111,Rohit Singh,Operations,27000.0
+112,Manya Rana,Customer Support,95000.0
+113,Reyansh Kulkarni,Engineering,100000.0
+114,Diya Malhotra,Research,25000.0
+115,Riya Arora,Administration,115000.0
+116,Rohan Saxena,IT,54000.0
+117,Sneha Joshi,HR,29000.0
+118,Navya Das,Finance,34000.0
+119,Ishaan Sharma,Sales,55000.0
+120,Saanvi Thakur,Marketing,110000.0
+121,Meera Reddy,Operations,52000.0
+122,Karan Kumar,Customer Support,41000.0
+123,Tanvi Saini,Engineering,98000.0
+124,Aditya Tiwari,Research,56000.0
+125,Kabir Mehta,Administration,77000.0
+126,Priya Gill,IT,37000.0
+127,Pooja Goyal,HR,109000.0
+128,Rohit Yadav,Finance,70000.0
+129,Manya Chopra,Sales,77000.0
+130,Reyansh Singh,Marketing,118000.0
+131,Diya Rana,Operations,111000.0
+132,Riya Kulkarni,Customer Support,32000.0
+133,Rohan Malhotra,Engineering,118000.0
+134,Sneha Arora,Research,38000.0
+135,Aarav Saxena,Administration,49000.0
+136,Shaurya Joshi,IT,93000.0
+137,Aarohi Das,HR,42000.0
+138,Isha Sharma,Finance,48000.0
+139,Karan Thakur,Sales,84000.0
+140,Tanvi Reddy,Marketing,34000.0
+141,Aditya Gupta,Operations,95000.0
+142,Kabir Mishra,Customer Support,31000.0
+143,Priya Tiwari,Engineering,26000.0
+144,Pooja Mehta,Research,55000.0
+145,Rohit Gill,Administration,77000.0
+146,Manya Goyal,IT,86000.0
+147,Reyansh Yadav,HR,76000.0
+148,Aadhya Chopra,Finance,46000.0
+149,Kavya Singh,Sales,25000.0
+150,Aman Rana,Marketing,58000.0
+151,Nisha Kulkarni,Operations,61000.0
+152,Aarav Malhotra,Customer Support,114000.0
+153,Shaurya Arora,Engineering,109000.0
+154,Aarohi Saxena,Research,44000.0
+155,Isha Joshi,Administration,62000.0
+156,Karan Das,IT,32000.0
+157,Tanvi Sharma,HR,119000.0
+158,Aditya Chauhan,Finance,32000.0
+159,Kabir Nair,Sales,32000.0
+160,Priya Gupta,Marketing,99000.0
+161,Rahul Mishra,Operations,89000.0
+162,Nikhil Tiwari,Customer Support,45000.0
+163,Pari Mehta,Engineering,90000.0
+164,Krishna Gill,Research,48000.0
+165,Aadhya Goyal,Administration,101000.0
+166,Kavya Yadav,IT,111000.0
+167,Aman Chopra,HR,76000.0
+168,Nisha Singh,Finance,97000.0
+169,Aarav Rana,Sales,99000.0
+170,Shaurya Kulkarni,Marketing,30000.0
+171,Aarohi Malhotra,Operations,35000.0
+172,Isha Arora,Customer Support,109000.0
+173,Karan Saxena,Engineering,97000.0
+174,Ira Joshi,Research,65000.0
+175,Arjun Shah,Administration,51000.0
+176,Ananya Verma,IT,55000.0
+177,Neha Chauhan,HR,75000.0
+178,Rahul Nair,Finance,110000.0
+179,Nikhil Gupta,Sales,83000.0
+180,Pari Mishra,Marketing,34000.0
+181,Krishna Tiwari,Operations,83000.0
+182,Aadhya Mehta,Customer Support,97000.0
+183,Kavya Gill,Engineering,34000.0
+184,Aman Goyal,Research,52000.0
+185,Nisha Yadav,Administration,58000.0
+186,Aarav Chopra,IT,69000.0
+187,Atharv Singh,HR,56000.0
+188,Anika Rana,Finance,61000.0
+189,Simran Kulkarni,Sales,81000.0
+190,Akash Malhotra,Marketing,115000.0
+191,Ira Arora,Operations,103000.0
+192,Arjun Pandey,Customer Support,26000.0
+193,Ananya Kapoor,Engineering,63000.0
+194,Neha Shah,Research,42000.0
+195,Rahul Verma,Administration,39000.0
+196,Nikhil Chauhan,IT,120000.0
+197,Pari Nair,HR,44000.0
+198,Krishna Gupta,Finance,61000.0
+199,Aadhya Mishra,Sales,51000.0
+200,Meera Tiwari,Marketing,51000.0
+201,Vikas Mehta,Operations,89000.0
+202,Anjali Gill,Customer Support,57000.0
+203,Vivaan Goyal,Engineering,36000.0
+204,Atharv Yadav,Research,60000.0
+205,Anika Chopra,Administration,25000.0
+206,Simran Singh,IT,41000.0
+207,Akash Rana,HR,45000.0
+208,Ira Kulkarni,Finance,95000.0
+209,Arjun Patel,Sales,96000.0
+210,Ananya Bansal,Marketing,39000.0
+211,Neha Pandey,Operations,113000.0
+212,Rahul Kapoor,Customer Support,94000.0
+213,Sneha Shah,Engineering,72000.0
+214,Navya Verma,Research,95000.0
+215,Ishaan Chauhan,Administration,80000.0
+216,Saanvi Nair,IT,30000.0
+217,Meera Gupta,HR,71000.0
+218,Vikas Mishra,Finance,70000.0
+219,Anjali Tiwari,Sales,112000.0
+220,Vivaan Mehta,Marketing,110000.0
+221,Atharv Gill,Operations,70000.0
+222,Anika Goyal,Customer Support,77000.0
+223,Simran Yadav,Engineering,120000.0
+224,Akash Chopra,Research,55000.0
+225,Ira Singh,Administration,47000.0
+226,Reyansh Saini,IT,28000.0
+227,Diya Agarwal,HR,119000.0
+228,Riya Patel,Finance,77000.0
+229,Rohan Bansal,Sales,59000.0
+230,Sneha Pandey,Marketing,114000.0
+231,Navya Kapoor,Operations,73000.0
+232,Ishaan Shah,Customer Support,85000.0
+233,Saanvi Verma,Engineering,50000.0
+234,Meera Chauhan,Research,69000.0
+235,Vikas Nair,Administration,54000.0
+236,Anjali Gupta,IT,28000.0
+237,Vivaan Mishra,HR,76000.0
+238,Atharv Tiwari,Finance,60000.0
+239,Priya Mehta,Sales,60000.0
+240,Pooja Gill,Marketing,107000.0
+241,Rohit Goyal,Operations,76000.0
+242,Manya Yadav,Customer Support,67000.0
+243,Reyansh Reddy,Engineering,39000.0
+244,Diya Kumar,Research,47000.0
+245,Riya Saini,Administration,58000.0
+246,Rohan Agarwal,IT,38000.0
+247,Sneha Patel,HR,80000.0
+248,Navya Bansal,Finance,118000.0
+249,Ishaan Pandey,Sales,80000.0
+250,Saanvi Kapoor,Marketing,90000.0
+251,Meera Shah,Operations,74000.0
+252,Karan Verma,Customer Support,49000.0
+253,Tanvi Chauhan,Engineering,30000.0
+254,Aditya Nair,Research,25000.0
+255,Kabir Gupta,Administration,93000.0
+256,Priya Mishra,IT,71000.0
+257,Pooja Tiwari,HR,33000.0
+258,Rohit Mehta,Finance,104000.0
+259,Manya Gill,Sales,109000.0
+260,Reyansh Sharma,Marketing,117000.0
+261,Diya Thakur,Operations,89000.0
+262,Riya Reddy,Customer Support,110000.0
+263,Rohan Kumar,Engineering,66000.0
+264,Sneha Saini,Research,114000.0
+265,Aarav Agarwal,Administration,95000.0
+266,Shaurya Patel,IT,49000.0
+267,Aarohi Bansal,HR,110000.0
+268,Isha Pandey,Finance,111000.0
+269,Karan Kapoor,Sales,103000.0
+270,Tanvi Shah,Marketing,63000.0
+271,Aditya Verma,Operations,95000.0
+272,Kabir Chauhan,Customer Support,63000.0
+273,Priya Nair,Engineering,51000.0
+274,Pooja Gupta,Research,99000.0
+275,Rohit Mishra,Administration,108000.0
+276,Manya Tiwari,IT,84000.0
+277,Reyansh Joshi,HR,81000.0
+278,Aadhya Das,Finance,90000.0
+279,Kavya Sharma,Sales,119000.0
+280,Aman Thakur,Marketing,109000.0
+281,Nisha Reddy,Operations,61000.0
+282,Aarav Kumar,Customer Support,109000.0
+283,Shaurya Saini,Engineering,67000.0
+284,Aarohi Agarwal,Research,55000.0
+285,Isha Patel,Administration,53000.0
+286,Karan Bansal,IT,43000.0
+287,Tanvi Pandey,HR,30000.0
+288,Aditya Kapoor,Finance,85000.0
+289,Kabir Shah,Sales,34000.0
+290,Priya Verma,Marketing,78000.0
+291,Rahul Chauhan,Operations,49000.0
+292,Nikhil Nair,Customer Support,88000.0
+293,Pari Gupta,Engineering,56000.0
+294,Krishna Arora,Research,108000.0
+295,Aadhya Saxena,Administration,38000.0
+296,Kavya Joshi,IT,53000.0
+297,Aman Das,HR,114000.0
+298,Nisha Sharma,Finance,84000.0
+299,Aarav Thakur,Sales,96000.0
+300,Shaurya Reddy,Marketing,40000.0
+301,Aarohi Kumar,Operations,42000.0
+302,Isha Saini,Customer Support,110000.0
+303,Karan Agarwal,Engineering,96000.0
+304,Ira Patel,Research,65000.0
+305,Arjun Bansal,Administration,103000.0
+306,Ananya Pandey,IT,79000.0
+307,Neha Kapoor,HR,82000.0
+308,Rahul Shah,Finance,120000.0
+309,Nikhil Verma,Sales,82000.0
+310,Pari Chauhan,Marketing,56000.0
+311,Krishna Kulkarni,Operations,91000.0
+312,Aadhya Malhotra,Customer Support,105000.0
+313,Kavya Arora,Engineering,60000.0
+314,Aman Saxena,Research,34000.0
+315,Nisha Joshi,Administration,55000.0
+316,Aarav Das,IT,67000.0
+317,Atharv Sharma,HR,94000.0
+318,Anika Thakur,Finance,42000.0
+319,Simran Reddy,Sales,54000.0
+320,Akash Kumar,Marketing,113000.0
+321,Ira Saini,Operations,115000.0
+322,Arjun Agarwal,Customer Support,33000.0
+323,Ananya Patel,Engineering,77000.0
+324,Neha Bansal,Research,94000.0
+325,Rahul Pandey,Administration,78000.0
+326,Nikhil Kapoor,IT,51000.0
+327,Pari Shah,HR,74000.0
+328,Krishna Singh,Finance,114000.0
+329,Aadhya Rana,Sales,98000.0
+330,Meera Kulkarni,Marketing,86000.0
+331,Vikas Malhotra,Operations,70000.0
+332,Anjali Arora,Customer Support,74000.0
+333,Vivaan Saxena,Engineering,93000.0
+334,Atharv Joshi,Research,102000.0
+335,Anika Das,Administration,87000.0
+336,Simran Sharma,IT,59000.0
+337,Akash Thakur,HR,87000.0
+338,Ira Reddy,Finance,74000.0
+339,Arjun Kumar,Sales,110000.0
+340,Ananya Saini,Marketing,117000.0
+341,Neha Agarwal,Operations,84000.0
+342,Rahul Patel,Customer Support,104000.0
+343,Sneha Bansal,Engineering,28000.0
+344,Navya Pandey,Research,100000.0
+345,Ishaan Yadav,Administration,109000.0
+346,Saanvi Chopra,IT,35000.0
+347,Meera Singh,HR,42000.0
+348,Vikas Rana,Finance,48000.0
+349,Anjali Kulkarni,Sales,58000.0
+350,Vivaan Malhotra,Marketing,66000.0
+351,Atharv Arora,Operations,83000.0
+352,Anika Saxena,Customer Support,68000.0
+353,Simran Joshi,Engineering,60000.0
+354,Akash Das,Research,57000.0
+355,Ira Sharma,Administration,85000.0
+356,Reyansh Thakur,IT,120000.0
+357,Diya Reddy,HR,31000.0
+358,Riya Kumar,Finance,53000.0
+359,Rohan Saini,Sales,108000.0
+360,Sneha Agarwal,Marketing,28000.0
+361,Navya Patel,Operations,50000.0
+362,Ishaan Gill,Customer Support,104000.0
+363,Saanvi Goyal,Engineering,55000.0
+364,Meera Yadav,Research,85000.0
+365,Vikas Chopra,Administration,97000.0
+366,Anjali Singh,IT,84000.0
+367,Vivaan Rana,HR,72000.0
+368,Atharv Kulkarni,Finance,102000.0
+369,Priya Malhotra,Sales,120000.0
+370,Pooja Arora,Marketing,45000.0
+371,Rohit Saxena,Operations,38000.0
+372,Manya Joshi,Customer Support,28000.0
+373,Reyansh Das,Engineering,98000.0
+374,Diya Sharma,Research,75000.0
+375,Riya Thakur,Administration,34000.0
+376,Rohan Reddy,IT,113000.0
+377,Sneha Kumar,HR,38000.0
+378,Navya Saini,Finance,112000.0
+379,Ishaan Tiwari,Sales,40000.0
+380,Saanvi Mehta,Marketing,30000.0
+381,Meera Gill,Operations,93000.0
+382,Karan Goyal,Customer Support,109000.0
+383,Tanvi Yadav,Engineering,33000.0
+384,Aditya Chopra,Research,107000.0
+385,Kabir Singh,Administration,26000.0
+386,Priya Rana,IT,87000.0
+387,Pooja Kulkarni,HR,80000.0
+388,Rohit Malhotra,Finance,106000.0
+389,Manya Arora,Sales,115000.0
+390,Reyansh Saxena,Marketing,80000.0
+391,Diya Joshi,Operations,118000.0
+392,Riya Das,Customer Support,108000.0
+393,Rohan Sharma,Engineering,103000.0
+394,Sneha Thakur,Research,86000.0
+395,Aarav Reddy,Administration,80000.0
+396,Shaurya Gupta,IT,59000.0
+397,Aarohi Mishra,HR,56000.0
+398,Isha Tiwari,Finance,60000.0
+399,Karan Mehta,Sales,56000.0
+400,Tanvi Gill,Marketing,97000.0
+401,Aditya Goyal,Operations,110000.0
+402,Kabir Yadav,Customer Support,68000.0
+403,Priya Chopra,Engineering,88000.0
+404,Pooja Singh,Research,48000.0
+405,Rohit Rana,Administration,52000.0
+406,Manya Kulkarni,IT,58000.0
+407,Reyansh Malhotra,HR,60000.0
+408,Aadhya Arora,Finance,114000.0
+409,Kavya Saxena,Sales,96000.0
+410,Aman Joshi,Marketing,91000.0
+411,Nisha Das,Operations,35000.0
+412,Aarav Sharma,Customer Support,117000.0
+413,Shaurya Chauhan,Engineering,87000.0
+414,Aarohi Nair,Research,55000.0
+415,Isha Gupta,Administration,107000.0
+416,Karan Mishra,IT,82000.0
+417,Tanvi Tiwari,HR,36000.0
+418,Aditya Mehta,Finance,53000.0
+419,Kabir Gill,Sales,113000.0
+420,Priya Goyal,Marketing,64000.0
+421,Rahul Yadav,Operations,72000.0
+422,Nikhil Chopra,Customer Support,95000.0
+423,Pari Singh,Engineering,69000.0
+424,Krishna Rana,Research,120000.0
+425,Aadhya Kulkarni,Administration,67000.0
+426,Kavya Malhotra,IT,114000.0
+427,Aman Arora,HR,59000.0
+428,Nisha Saxena,Finance,57000.0
+429,Aarav Joshi,Sales,40000.0
+430,Shaurya Shah,Marketing,65000.0
+431,Aarohi Verma,Operations,120000.0
+432,Isha Chauhan,Customer Support,113000.0
+433,Karan Nair,Engineering,49000.0
+434,Ira Gupta,Research,119000.0
+435,Arjun Mishra,Administration,60000.0
+436,Ananya Tiwari,IT,92000.0
+437,Neha Mehta,HR,61000.0
+438,Rahul Gill,Finance,49000.0
+439,Nikhil Goyal,Sales,54000.0
+440,Pari Yadav,Marketing,47000.0
+441,Krishna Chopra,Operations,26000.0
+442,Aadhya Singh,Customer Support,41000.0
+443,Kavya Rana,Engineering,30000.0
+444,Aman Kulkarni,Research,95000.0
+445,Nisha Malhotra,Administration,114000.0
+446,Aarav Arora,IT,106000.0
+447,Atharv Pandey,HR,38000.0
+448,Anika Kapoor,Finance,98000.0
+449,Simran Shah,Sales,85000.0
+450,Akash Verma,Marketing,81000.0
+451,Ira Chauhan,Operations,48000.0
+452,Arjun Nair,Customer Support,57000.0
+453,Ananya Gupta,Engineering,39000.0
+454,Neha Mishra,Research,76000.0
+455,Rahul Tiwari,Administration,34000.0
+456,Nikhil Mehta,IT,105000.0
+457,Pari Gill,HR,44000.0
+458,Krishna Goyal,Finance,97000.0
+459,Aadhya Yadav,Sales,35000.0
+460,Meera Chopra,Marketing,40000.0
+461,Vikas Singh,Operations,78000.0
+462,Anjali Rana,Customer Support,101000.0
+463,Vivaan Kulkarni,Engineering,53000.0
+464,Atharv Patel,Research,73000.0
+465,Anika Bansal,Administration,81000.0
+466,Simran Pandey,IT,100000.0
+467,Akash Kapoor,HR,64000.0
+468,Ira Shah,Finance,104000.0
+469,Arjun Verma,Sales,103000.0
+470,Ananya Chauhan,Marketing,51000.0
+471,Neha Nair,Operations,58000.0
+472,Rahul Gupta,Customer Support,45000.0
+473,Sneha Mishra,Engineering,47000.0
+474,Navya Tiwari,Research,34000.0
+475,Ishaan Mehta,Administration,25000.0
+476,Saanvi Gill,IT,82000.0
+477,Meera Goyal,HR,85000.0
+478,Vikas Yadav,Finance,29000.0
+479,Anjali Chopra,Sales,61000.0
+480,Vivaan Singh,Marketing,114000.0
+481,Atharv Saini,Operations,34000.0
+482,Anika Agarwal,Customer Support,58000.0
+483,Simran Patel,Engineering,109000.0
+484,Akash Bansal,Research,79000.0
+485,Ira Pandey,Administration,94000.0
+486,Reyansh Kapoor,IT,107000.0
+487,Diya Shah,HR,59000.0
+488,Riya Verma,Finance,34000.0
+489,Rohan Chauhan,Sales,46000.0
+490,Sneha Nair,Marketing,101000.0
+491,Navya Gupta,Operations,61000.0
+492,Ishaan Mishra,Customer Support,40000.0
+493,Saanvi Tiwari,Engineering,113000.0
+494,Meera Mehta,Research,114000.0
+495,Vikas Gill,Administration,59000.0
+496,Anjali Goyal,IT,94000.0
+497,Vivaan Yadav,HR,81000.0
+498,Atharv Reddy,Finance,101000.0
+499,Priya Kumar,Sales,80000.0
+500,Pooja Saini,Marketing,102000.0
+501,Rohit Agarwal,Operations,28000.0
+502,Manya Patel,Customer Support,54000.0
+503,Reyansh Bansal,Engineering,100000.0
+504,Diya Pandey,Research,111000.0
+505,Riya Kapoor,Administration,98000.0
+506,Rohan Shah,IT,47000.0
+507,Sneha Verma,HR,91000.0
+508,Navya Chauhan,Finance,60000.0
+509,Ishaan Nair,Sales,99000.0
+510,Saanvi Gupta,Marketing,106000.0
+511,Meera Mishra,Operations,36000.0
+512,Karan Tiwari,Customer Support,69000.0
+513,Tanvi Mehta,Engineering,67000.0
+514,Aditya Gill,Research,110000.0
+515,Kabir Sharma,Administration,45000.0
+516,Priya Thakur,IT,77000.0
+517,Pooja Reddy,HR,61000.0
+518,Rohit Kumar,Finance,95000.0
+519,Manya Saini,Sales,83000.0
+520,Reyansh Agarwal,Marketing,65000.0
+521,Diya Patel,Operations,66000.0
+522,Riya Bansal,Customer Support,76000.0
+523,Rohan Pandey,Engineering,25000.0
+524,Sneha Kapoor,Research,84000.0
+525,Aarav Shah,Administration,31000.0
+526,Shaurya Verma,IT,91000.0
+527,Aarohi Chauhan,HR,104000.0
+528,Isha Nair,Finance,105000.0
+529,Karan Gupta,Sales,31000.0
+530,Tanvi Mishra,Marketing,59000.0
+531,Aditya Tiwari,Operations,41000.0
+532,Kabir Joshi,Customer Support,81000.0
+533,Priya Das,Engineering,40000.0
+534,Pooja Sharma,Research,105000.0
+535,Rohit Thakur,Administration,55000.0
+536,Manya Reddy,IT,64000.0
+537,Reyansh Kumar,HR,26000.0
+538,Aadhya Saini,Finance,77000.0
+539,Kavya Agarwal,Sales,53000.0
+540,Aman Patel,Marketing,84000.0
+541,Nisha Bansal,Operations,107000.0
+542,Aarav Pandey,Customer Support,88000.0
+543,Shaurya Kapoor,Engineering,90000.0
+544,Aarohi Shah,Research,78000.0
+545,Isha Verma,Administration,85000.0
+546,Karan Chauhan,IT,83000.0
+547,Tanvi Nair,HR,43000.0
+548,Aditya Gupta,Finance,49000.0
+549,Kabir Arora,Sales,90000.0
+550,Priya Saxena,Marketing,33000.0
+551,Rahul Joshi,Operations,78000.0
+552,Nikhil Das,Customer Support,89000.0
+553,Pari Sharma,Engineering,25000.0
+554,Krishna Thakur,Research,117000.0
+555,Aadhya Reddy,Administration,100000.0
+556,Kavya Kumar,IT,109000.0
+557,Aman Saini,HR,44000.0
+558,Nisha Agarwal,Finance,93000.0
+559,Aarav Patel,Sales,69000.0
+560,Shaurya Bansal,Marketing,95000.0
+561,Aarohi Pandey,Operations,73000.0
+562,Isha Kapoor,Customer Support,66000.0
+563,Karan Shah,Engineering,114000.0
+564,Ira Verma,Research,98000.0
+565,Arjun Chauhan,Administration,54000.0
+566,Ananya Kulkarni,IT,30000.0
+567,Neha Malhotra,HR,120000.0
+568,Rahul Arora,Finance,115000.0
+569,Nikhil Saxena,Sales,74000.0
+570,Pari Joshi,Marketing,88000.0
+571,Krishna Das,Operations,41000.0
+572,Aadhya Sharma,Customer Support,100000.0
+573,Kavya Thakur,Engineering,37000.0
+574,Aman Reddy,Research,37000.0
+575,Nisha Kumar,Administration,83000.0
+576,Aarav Saini,IT,117000.0
+577,Atharv Agarwal,HR,77000.0
+578,Anika Patel,Finance,34000.0
+579,Simran Bansal,Sales,58000.0
+580,Akash Pandey,Marketing,104000.0
+581,Ira Kapoor,Operations,108000.0
+582,Arjun Shah,Customer Support,67000.0
+583,Ananya Singh,Engineering,73000.0
+584,Neha Rana,Research,105000.0
+585,Rahul Kulkarni,Administration,94000.0
+586,Nikhil Malhotra,IT,104000.0
+587,Pari Arora,HR,55000.0
+588,Krishna Saxena,Finance,54000.0
+589,Aadhya Joshi,Sales,80000.0
+590,Meera Das,Marketing,106000.0
+591,Vikas Sharma,Operations,81000.0
+592,Anjali Thakur,Customer Support,113000.0
+593,Vivaan Reddy,Engineering,28000.0
+594,Atharv Kumar,Research,66000.0
+595,Anika Saini,Administration,62000.0
+596,Simran Agarwal,IT,72000.0
+597,Akash Patel,HR,43000.0
+598,Ira Bansal,Finance,92000.0
+599,Arjun Pandey,Sales,97000.0
+600,Ananya Yadav,Marketing,46000.0
+601,Neha Chopra,Operations,35000.0
+602,Rahul Singh,Customer Support,73000.0
+603,Sneha Rana,Engineering,112000.0
+604,Navya Kulkarni,Research,88000.0
+605,Ishaan Malhotra,Administration,43000.0
+606,Saanvi Arora,IT,84000.0
+607,Meera Saxena,HR,83000.0
+608,Vikas Joshi,Finance,110000.0
+609,Anjali Das,Sales,84000.0
+610,Vivaan Sharma,Marketing,111000.0
+611,Atharv Thakur,Operations,45000.0
+612,Anika Reddy,Customer Support,81000.0
+613,Simran Kumar,Engineering,100000.0
+614,Akash Saini,Research,106000.0
+615,Ira Agarwal,Administration,113000.0
+616,Reyansh Patel,IT,83000.0
+617,Diya Gill,HR,50000.0
+618,Riya Goyal,Finance,86000.0
+619,Rohan Yadav,Sales,55000.0
+620,Sneha Chopra,Marketing,98000.0
+621,Navya Singh,Operations,98000.0
+622,Ishaan Rana,Customer Support,114000.0
+623,Saanvi Kulkarni,Engineering,27000.0
+624,Meera Malhotra,Research,60000.0
+625,Vikas Arora,Administration,97000.0
+626,Anjali Saxena,IT,102000.0
+627,Vivaan Joshi,HR,61000.0
+628,Atharv Das,Finance,102000.0
+629,Priya Sharma,Sales,53000.0
+630,Pooja Thakur,Marketing,104000.0
+631,Rohit Reddy,Operations,111000.0
+632,Manya Kumar,Customer Support,105000.0
+633,Reyansh Saini,Engineering,105000.0
+634,Diya Tiwari,Research,64000.0
+635,Riya Mehta,Administration,29000.0
+636,Rohan Gill,IT,71000.0
+637,Sneha Goyal,HR,36000.0
+638,Navya Yadav,Finance,66000.0
+639,Ishaan Chopra,Sales,47000.0
+640,Saanvi Singh,Marketing,41000.0
+641,Meera Rana,Operations,71000.0
+642,Karan Kulkarni,Customer Support,89000.0
+643,Tanvi Malhotra,Engineering,46000.0
+644,Aditya Arora,Research,86000.0
+645,Kabir Saxena,Administration,120000.0
+646,Priya Joshi,IT,39000.0
+647,Pooja Das,HR,34000.0
+648,Rohit Sharma,Finance,53000.0
+649,Manya Thakur,Sales,96000.0
+650,Reyansh Reddy,Marketing,36000.0
+651,Diya Gupta,Operations,26000.0
+652,Riya Mishra,Customer Support,93000.0
+653,Rohan Tiwari,Engineering,83000.0
+654,Sneha Mehta,Research,111000.0
+655,Aarav Gill,Administration,99000.0
+656,Shaurya Goyal,IT,106000.0
+657,Aarohi Yadav,HR,38000.0
+658,Isha Chopra,Finance,85000.0
+659,Karan Singh,Sales,104000.0
+660,Tanvi Rana,Marketing,66000.0
+661,Aditya Kulkarni,Operations,53000.0
+662,Kabir Malhotra,Customer Support,106000.0
+663,Priya Arora,Engineering,114000.0
+664,Pooja Saxena,Research,108000.0
+665,Rohit Joshi,Administration,39000.0
+666,Manya Das,IT,30000.0
+667,Reyansh Sharma,HR,63000.0
+668,Aadhya Chauhan,Finance,39000.0
+669,Kavya Nair,Sales,55000.0
+670,Aman Gupta,Marketing,42000.0
+671,Nisha Mishra,Operations,83000.0
+672,Aarav Tiwari,Customer Support,110000.0
+673,Shaurya Mehta,Engineering,78000.0
+674,Aarohi Gill,Research,120000.0
+675,Isha Goyal,Administration,78000.0
+676,Karan Yadav,IT,87000.0
+677,Tanvi Chopra,HR,77000.0
+678,Aditya Singh,Finance,29000.0
+679,Kabir Rana,Sales,52000.0
+680,Priya Kulkarni,Marketing,81000.0
+681,Rahul Malhotra,Operations,71000.0
+682,Nikhil Arora,Customer Support,112000.0
+683,Pari Saxena,Engineering,94000.0
+684,Krishna Joshi,Research,32000.0
+685,Aadhya Shah,Administration,60000.0
+686,Kavya Verma,IT,40000.0
+687,Aman Chauhan,HR,36000.0
+688,Nisha Nair,Finance,107000.0
+689,Aarav Gupta,Sales,27000.0
+690,Shaurya Mishra,Marketing,67000.0
+691,Aarohi Tiwari,Operations,41000.0
+692,Isha Mehta,Customer Support,51000.0
+693,Karan Gill,Engineering,95000.0
+694,Ira Goyal,Research,100000.0
+695,Arjun Yadav,Administration,54000.0
+696,Ananya Chopra,IT,43000.0
+697,Neha Singh,HR,25000.0
+698,Rahul Rana,Finance,43000.0
+699,Nikhil Kulkarni,Sales,94000.0
+700,Pari Malhotra,Marketing,47000.0
+701,Krishna Arora,Operations,109000.0
+702,Aadhya Pandey,Customer Support,41000.0
+703,Kavya Kapoor,Engineering,70000.0
+704,Aman Shah,Research,100000.0
+705,Nisha Verma,Administration,27000.0
+706,Aarav Chauhan,IT,58000.0
+707,Atharv Nair,HR,41000.0
+708,Anika Gupta,Finance,92000.0
+709,Simran Mishra,Sales,120000.0
+710,Akash Tiwari,Marketing,85000.0
+711,Ira Mehta,Operations,71000.0
+712,Arjun Gill,Customer Support,100000.0
+713,Ananya Goyal,Engineering,82000.0
+714,Neha Yadav,Research,53000.0
+715,Rahul Chopra,Administration,30000.0
+716,Nikhil Singh,IT,63000.0
+717,Pari Rana,HR,107000.0
+718,Krishna Kulkarni,Finance,32000.0
+719,Aadhya Patel,Sales,76000.0
+720,Meera Bansal,Marketing,112000.0
+721,Vikas Pandey,Operations,87000.0
+722,Anjali Kapoor,Customer Support,34000.0
+723,Vivaan Shah,Engineering,66000.0
+724,Atharv Verma,Research,43000.0
+725,Anika Chauhan,Administration,41000.0
+726,Simran Nair,IT,104000.0
+727,Akash Gupta,HR,95000.0
+728,Ira Mishra,Finance,73000.0
+729,Arjun Tiwari,Sales,92000.0
+730,Ananya Mehta,Marketing,83000.0
+731,Neha Gill,Operations,102000.0
+732,Rahul Goyal,Customer Support,37000.0
+733,Sneha Yadav,Engineering,108000.0
+734,Navya Chopra,Research,117000.0
+735,Ishaan Singh,Administration,80000.0
+736,Saanvi Saini,IT,54000.0
+737,Meera Agarwal,HR,68000.0
+738,Vikas Patel,Finance,76000.0
+739,Anjali Bansal,Sales,118000.0
+740,Vivaan Pandey,Marketing,65000.0
+741,Atharv Kapoor,Operations,65000.0
+742,Anika Shah,Customer Support,72000.0
+743,Simran Verma,Engineering,112000.0
+744,Akash Chauhan,Research,33000.0
+745,Ira Nair,Administration,35000.0
+746,Reyansh Gupta,IT,80000.0
+747,Diya Mishra,HR,120000.0
+748,Riya Tiwari,Finance,41000.0
+749,Rohan Mehta,Sales,32000.0
+750,Sneha Gill,Marketing,96000.0
+751,Navya Goyal,Operations,67000.0
+752,Ishaan Yadav,Customer Support,77000.0
+753,Saanvi Reddy,Engineering,110000.0
+754,Meera Kumar,Research,117000.0
+755,Vikas Saini,Administration,61000.0
+756,Anjali Agarwal,IT,64000.0
+757,Vivaan Patel,HR,38000.0
+758,Atharv Bansal,Finance,89000.0
+759,Priya Pandey,Sales,44000.0
+760,Pooja Kapoor,Marketing,53000.0
+761,Rohit Shah,Operations,69000.0
+762,Manya Verma,Customer Support,72000.0
+763,Reyansh Chauhan,Engineering,60000.0
+764,Diya Nair,Research,53000.0
+765,Riya Gupta,Administration,96000.0
+766,Rohan Mishra,IT,103000.0
+767,Sneha Tiwari,HR,28000.0
+768,Navya Mehta,Finance,109000.0
+769,Ishaan Gill,Sales,28000.0
+770,Saanvi Sharma,Marketing,59000.0
+771,Meera Thakur,Operations,68000.0
+772,Karan Reddy,Customer Support,25000.0
+773,Tanvi Kumar,Engineering,43000.0
+774,Aditya Saini,Research,109000.0
+775,Kabir Agarwal,Administration,33000.0
+776,Priya Patel,IT,119000.0
+777,Pooja Bansal,HR,36000.0
+778,Rohit Pandey,Finance,52000.0
+779,Manya Kapoor,Sales,78000.0
+780,Reyansh Shah,Marketing,68000.0
+781,Diya Verma,Operations,72000.0
+782,Riya Chauhan,Customer Support,117000.0
+783,Rohan Nair,Engineering,97000.0
+784,Sneha Gupta,Research,35000.0
+785,Aarav Mishra,Administration,44000.0
+786,Shaurya Tiwari,IT,104000.0
+787,Aarohi Joshi,HR,111000.0
+788,Isha Das,Finance,59000.0
+789,Karan Sharma,Sales,109000.0
+790,Tanvi Thakur,Marketing,87000.0
+791,Aditya Reddy,Operations,81000.0
+792,Kabir Kumar,Customer Support,59000.0
+793,Priya Saini,Engineering,90000.0
+794,Pooja Agarwal,Research,69000.0
+795,Rohit Patel,Administration,39000.0
+796,Manya Bansal,IT,111000.0
+797,Reyansh Pandey,HR,87000.0
+798,Aadhya Kapoor,Finance,110000.0
+799,Kavya Shah,Sales,30000.0
+800,Aman Verma,Marketing,75000.0
+801,Nisha Chauhan,Operations,32000.0
+802,Aarav Nair,Customer Support,51000.0
+803,Shaurya Gupta,Engineering,52000.0
+804,Aarohi Arora,Research,57000.0
+805,Isha Saxena,Administration,66000.0
+806,Karan Joshi,IT,25000.0
+807,Tanvi Das,HR,120000.0
+808,Aditya Sharma,Finance,47000.0
+809,Kabir Thakur,Sales,73000.0
+810,Priya Reddy,Marketing,115000.0
+811,Rahul Kumar,Operations,89000.0
+812,Nikhil Saini,Customer Support,110000.0
+813,Pari Agarwal,Engineering,34000.0
+814,Krishna Patel,Research,119000.0
+815,Aadhya Bansal,Administration,80000.0
+816,Kavya Pandey,IT,83000.0
+817,Aman Kapoor,HR,65000.0
+818,Nisha Shah,Finance,79000.0
+819,Aarav Verma,Sales,76000.0
+820,Shaurya Chauhan,Marketing,62000.0
+821,Aarohi Kulkarni,Operations,76000.0
+822,Isha Malhotra,Customer Support,66000.0
+823,Karan Arora,Engineering,104000.0
+824,Ira Saxena,Research,113000.0
+825,Arjun Joshi,Administration,36000.0
+826,Ananya Das,IT,38000.0
+827,Neha Sharma,HR,80000.0
+828,Rahul Thakur,Finance,76000.0
+829,Nikhil Reddy,Sales,35000.0
+830,Pari Kumar,Marketing,64000.0
+831,Krishna Saini,Operations,53000.0
+832,Aadhya Agarwal,Customer Support,46000.0
+833,Kavya Patel,Engineering,90000.0
+834,Aman Bansal,Research,92000.0
+835,Nisha Pandey,Administration,49000.0
+836,Aarav Kapoor,IT,69000.0
+837,Atharv Shah,HR,55000.0
+838,Anika Singh,Finance,43000.0
+839,Simran Rana,Sales,50000.0
+840,Akash Kulkarni,Marketing,102000.0
+841,Ira Malhotra,Operations,108000.0
+842,Arjun Arora,Customer Support,47000.0
+843,Ananya Saxena,Engineering,84000.0
+844,Neha Joshi,Research,99000.0
+845,Rahul Das,Administration,112000.0
+846,Nikhil Sharma,IT,107000.0
+847,Pari Thakur,HR,66000.0
+848,Krishna Reddy,Finance,44000.0
+849,Aadhya Kumar,Sales,33000.0
+850,Meera Saini,Marketing,81000.0
+851,Vikas Agarwal,Operations,60000.0
+852,Anjali Patel,Customer Support,32000.0
+853,Vivaan Bansal,Engineering,89000.0
+854,Atharv Pandey,Research,64000.0
+855,Anika Yadav,Administration,82000.0
+856,Simran Chopra,IT,32000.0
+857,Akash Singh,HR,61000.0
+858,Ira Rana,Finance,107000.0
+859,Arjun Kulkarni,Sales,103000.0
+860,Ananya Malhotra,Marketing,89000.0
+861,Neha Arora,Operations,84000.0
+862,Rahul Saxena,Customer Support,95000.0
+863,Sneha Joshi,Engineering,82000.0
+864,Navya Das,Research,108000.0
+865,Ishaan Sharma,Administration,66000.0
+866,Saanvi Thakur,IT,85000.0
+867,Meera Reddy,HR,44000.0
+868,Vikas Kumar,Finance,82000.0
+869,Anjali Saini,Sales,68000.0
+870,Vivaan Agarwal,Marketing,89000.0
+871,Atharv Patel,Operations,30000.0
+872,Anika Gill,Customer Support,115000.0
+873,Simran Goyal,Engineering,81000.0
+874,Akash Yadav,Research,91000.0
+875,Ira Chopra,Administration,45000.0
+876,Reyansh Singh,IT,72000.0
+877,Diya Rana,HR,74000.0
+878,Riya Kulkarni,Finance,68000.0
+879,Rohan Malhotra,Sales,31000.0
+880,Sneha Arora,Marketing,33000.0
+881,Navya Saxena,Operations,37000.0
+882,Ishaan Joshi,Customer Support,111000.0
+883,Saanvi Das,Engineering,61000.0
+884,Meera Sharma,Research,117000.0
+885,Vikas Thakur,Administration,44000.0
+886,Anjali Reddy,IT,35000.0
+887,Vivaan Kumar,HR,109000.0
+888,Atharv Saini,Finance,69000.0
+889,Priya Tiwari,Sales,108000.0
+890,Pooja Mehta,Marketing,41000.0
+891,Rohit Gill,Operations,115000.0
+892,Manya Goyal,Customer Support,64000.0
+893,Reyansh Yadav,Engineering,73000.0
+894,Diya Chopra,Research,41000.0
+895,Riya Singh,Administration,36000.0
+896,Rohan Rana,IT,90000.0
+897,Sneha Kulkarni,HR,27000.0
+898,Navya Malhotra,Finance,64000.0
+899,Ishaan Arora,Sales,52000.0
+900,Saanvi Saxena,Marketing,87000.0
+901,Meera Joshi,Operations,53000.0
+902,Karan Das,Customer Support,44000.0
+903,Tanvi Sharma,Engineering,62000.0
+904,Aditya Thakur,Research,89000.0
+905,Kabir Reddy,Administration,119000.0
+906,Priya Gupta,IT,29000.0
+907,Pooja Mishra,HR,104000.0
+908,Rohit Tiwari,Finance,101000.0
+909,Manya Mehta,Sales,44000.0
+910,Reyansh Gill,Marketing,48000.0
+911,Diya Goyal,Operations,46000.0
+912,Riya Yadav,Customer Support,30000.0
+913,Rohan Chopra,Engineering,71000.0
+914,Sneha Singh,Research,81000.0
+915,Aarav Rana,Administration,61000.0
+916,Shaurya Kulkarni,IT,54000.0
+917,Aarohi Malhotra,HR,55000.0
+918,Isha Arora,Finance,85000.0
+919,Karan Saxena,Sales,72000.0
+920,Tanvi Joshi,Marketing,81000.0
+921,Aditya Das,Operations,61000.0
+922,Kabir Sharma,Customer Support,89000.0
+923,Priya Chauhan,Engineering,78000.0
+924,Pooja Nair,Research,50000.0
+925,Rohit Gupta,Administration,42000.0
+926,Manya Mishra,IT,31000.0
+927,Reyansh Tiwari,HR,72000.0
+928,Aadhya Mehta,Finance,38000.0
+929,Kavya Gill,Sales,40000.0
+930,Aman Goyal,Marketing,35000.0
+931,Nisha Yadav,Operations,59000.0
+932,Aarav Chopra,Customer Support,90000.0
+933,Shaurya Singh,Engineering,80000.0
+934,Aarohi Rana,Research,53000.0
+935,Isha Kulkarni,Administration,69000.0
+936,Karan Malhotra,IT,78000.0
+937,Tanvi Arora,HR,75000.0
+938,Aditya Saxena,Finance,72000.0
+939,Kabir Joshi,Sales,74000.0
+940,Priya Shah,Marketing,72000.0
+941,Rahul Verma,Operations,28000.0
+942,Nikhil Chauhan,Customer Support,37000.0
+943,Pari Nair,Engineering,43000.0
+944,Krishna Gupta,Research,29000.0
+945,Aadhya Mishra,Administration,85000.0
+946,Kavya Tiwari,IT,115000.0
+947,Aman Mehta,HR,82000.0
+948,Nisha Gill,Finance,25000.0
+949,Aarav Goyal,Sales,27000.0
+950,Shaurya Yadav,Marketing,52000.0
+951,Aarohi Chopra,Operations,95000.0
+952,Isha Singh,Customer Support,92000.0
+953,Karan Rana,Engineering,39000.0
+954,Ira Kulkarni,Research,55000.0
+955,Arjun Malhotra,Administration,40000.0
+956,Ananya Arora,IT,55000.0
+957,Neha Pandey,HR,106000.0
+958,Rahul Kapoor,Finance,83000.0
+959,Nikhil Shah,Sales,39000.0
+960,Pari Verma,Marketing,101000.0
+961,Krishna Chauhan,Operations,27000.0
+962,Aadhya Nair,Customer Support,98000.0
+963,Kavya Gupta,Engineering,116000.0
+964,Aman Mishra,Research,62000.0
+965,Nisha Tiwari,Administration,25000.0
+966,Aarav Mehta,IT,70000.0
+967,Atharv Gill,HR,98000.0
+968,Anika Goyal,Finance,48000.0
+969,Simran Yadav,Sales,92000.0
+970,Akash Chopra,Marketing,33000.0
+971,Ira Singh,Operations,94000.0
+972,Arjun Rana,Customer Support,89000.0
+973,Ananya Kulkarni,Engineering,27000.0
+974,Neha Patel,Research,85000.0
+975,Rahul Bansal,Administration,106000.0
+976,Nikhil Pandey,IT,72000.0
+977,Pari Kapoor,HR,120000.0
+978,Krishna Shah,Finance,70000.0
+979,Aadhya Verma,Sales,69000.0
+980,Meera Chauhan,Marketing,118000.0
+981,Vikas Nair,Operations,99000.0
+982,Anjali Gupta,Customer Support,42000.0
+983,Vivaan Mishra,Engineering,70000.0
+984,Atharv Tiwari,Research,68000.0
+985,Anika Mehta,Administration,112000.0
+986,Simran Gill,IT,114000.0
+987,Akash Goyal,HR,105000.0
+988,Ira Yadav,Finance,42000.0
+989,Arjun Chopra,Sales,116000.0
+990,Ananya Singh,Marketing,29000.0
+991,Neha Saini,Operations,50000.0
+992,Rahul Agarwal,Customer Support,50000.0
+993,Sneha Patel,Engineering,65000.0
+994,Navya Bansal,Research,90000.0
+995,Ishaan Pandey,Administration,94000.0
+996,Saanvi Kapoor,IT,57000.0
+997,Meera Shah,HR,107000.0
+998,Vikas Verma,Finance,61000.0
+999,Anjali Chauhan,Sales,31000.0
+1000,Vivaan Nair,Marketing,59000.0
+1001,Atharv Gupta,Operations,72000.0
+1002,Anika Mishra,Customer Support,76000.0
+1003,Simran Tiwari,Engineering,74000.0
+1004,Akash Mehta,Research,48000.0
+1005,Ira Gill,Administration,113000.0
+1006,Amit Sharma,IT,40000.0

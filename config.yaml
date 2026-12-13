@@ -1,0 +1,21 @@
+schedules:
+- name: Daliy_Employee_Report
+  query: SELECT id, name, department, salary FROM employees ORDER BY id
+  frequency: daily
+  time: '21:12'
+  enabled: true
+- name: Employee_test
+  query: SELECT id, name, department, salary FROM employees ORDER BY id
+  frequency: weekly
+  time: 09:00
+  enabled: true
+  day: mon
+- name: Employee_Report
+  query: 'SELECT *
+
+    FROM employees
+
+    WHERE name = ''Rahul Sharma'';'
+  frequency: daily
+  time: 09:00
+  enabled: true

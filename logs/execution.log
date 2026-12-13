@@ -1,0 +1,98 @@
+2026-10-18 22:25:32,214 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 5 | CSV: reports/Employee_Report_20261018_222531.csv | Excel: reports/Employee_Report_20261018_222531.xlsx
+2026-10-18 22:34:22,643 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 5 | CSV: reports/Employee_Report_20261018_223422.csv | Excel: reports/Employee_Report_20261018_223422.xlsx
+2026-10-18 22:40:19,157 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 5 | CSV: reports/Employee_Report_20261018_224018.csv | Excel: reports/Employee_Report_20261018_224018.xlsx
+2026-10-18 22:41:32,235 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-18 22:41:32,235 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-18 22:41:32,266 - INFO - Scheduler started
+2026-10-18 22:56:56,277 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 5
+2026-10-18 22:57:04,526 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-18 22:57:04,527 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-18 22:57:04,527 - INFO - Scheduler started
+2026-10-18 22:57:10,271 - INFO - Scheduler has been shut down
+2026-10-18 22:57:29,437 - INFO - CSV import successful. Records: 1000
+2026-10-18 22:57:30,263 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 1005
+2026-10-18 23:05:12,721 - INFO - CSV import completed. New employees: 0
+2026-10-18 23:05:54,512 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 1005
+2026-10-18 23:05:59,879 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-18 23:05:59,880 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-18 23:05:59,880 - INFO - Scheduler started
+2026-10-18 23:07:07,175 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 1005
+2026-10-18 23:07:16,782 - INFO - CSV import completed. New employees: 0
+2026-10-18 23:09:28,492 - INFO - Scheduler has been shut down
+2026-10-18 23:17:00,032 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-18 23:17:00,033 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-18 23:17:00,033 - INFO - Scheduler started
+2026-10-18 23:17:56,151 - INFO - Scheduler has been shut down
+2026-10-19 20:08:34,402 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 1006
+2026-10-19 20:08:42,203 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 20:08:42,204 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 20:08:42,204 - INFO - Scheduler started
+2026-10-19 20:09:01,567 - INFO - Scheduler has been shut down
+2026-10-19 20:28:01,441 - WARNING - Matplotlib is building the font cache; this may take a moment.
+2026-10-19 20:28:01,501 - INFO - generated new fontManager
+2026-10-19 20:41:33,416 - INFO - Report: Employee_Report | Status: SUCCESS | Records: 1000
+2026-10-19 20:56:59,976 - INFO - Report generated successfully: Employee_Report
+2026-10-19 21:02:03,998 - INFO - Report generated successfully: Employee_Report
+2026-10-19 21:04:38,344 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 21:04:38,345 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 21:04:38,345 - INFO - Scheduler started
+2026-10-19 21:04:38,347 - INFO - Scheduler started with 1 jobs.
+2026-10-19 21:08:58,543 - INFO - Scheduler has been shut down
+2026-10-19 21:09:30,305 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 21:09:30,306 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 21:09:30,306 - INFO - Scheduler started
+2026-10-19 21:09:30,308 - INFO - Scheduler started with 1 jobs.
+2026-10-19 21:11:06,139 - INFO - Scheduler has been shut down
+2026-10-19 21:11:37,694 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 21:11:37,695 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 21:11:37,696 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 21:11:37,696 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 21:11:37,697 - INFO - Scheduler started
+2026-10-19 21:11:37,698 - INFO - Scheduler started with 2 jobs.
+2026-10-19 21:12:45,481 - INFO - Scheduler has been shut down
+2026-10-19 21:14:12,852 - INFO - Report generated successfully: Employee_Report
+2026-10-19 21:17:40,402 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 21:17:40,403 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-19 21:17:40,404 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 21:17:40,404 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-10-19 21:17:40,404 - INFO - Scheduler started
+2026-10-19 21:17:40,405 - INFO - Scheduler started with 2 jobs.
+2026-10-19 21:19:00,002 - INFO - Running job "run_scheduled_report (trigger: cron[hour='21', minute='19'], next run at: 2026-10-19 21:19:00 IST)" (scheduled at 2026-10-19 21:19:00+05:30)
+2026-10-19 21:19:00,003 - INFO - Scheduled report started: Employee_Report
+2026-10-19 21:19:00,183 - INFO - Report generated successfully: Employee_Report
+2026-10-19 21:19:00,184 - INFO - Scheduled report completed: Employee_Report
+2026-10-19 21:19:00,184 - INFO - Job "run_scheduled_report (trigger: cron[hour='21', minute='19'], next run at: 2026-10-20 21:19:00 IST)" executed successfully
+2026-10-19 21:20:33,815 - INFO - Scheduler has been shut down
+2026-11-10 18:36:04,437 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-11-10 18:36:04,438 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-11-10 18:36:04,439 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-11-10 18:36:04,439 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-11-10 18:36:04,439 - INFO - Scheduler started
+2026-11-10 18:36:04,450 - INFO - Scheduler started with 2 jobs.
+2026-11-10 18:36:39,174 - INFO - Report generated successfully: Employee_Report
+2026-12-13 15:42:18,800 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:42:18,801 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:42:18,802 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:42:18,803 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:42:18,803 - INFO - Scheduler started
+2026-12-13 15:42:18,804 - INFO - Scheduler started with 2 jobs.
+2026-12-13 15:42:27,352 - INFO - Report generated successfully: Employee_Report
+2026-12-13 15:42:35,281 - INFO - Scheduler has been shut down
+2026-12-13 15:43:53,630 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:43:53,631 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:43:53,631 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:43:53,632 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:43:53,632 - INFO - Scheduler started
+2026-12-13 15:43:53,633 - INFO - Scheduler started with 2 jobs.
+2026-12-13 15:44:01,904 - INFO - Report generated successfully: Employee_test
+2026-12-13 15:44:05,492 - INFO - Scheduler has been shut down
+2026-12-13 15:45:20,128 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:45:20,129 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:45:20,129 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-13 15:45:20,129 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:45:20,130 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:45:20,130 - INFO - Added job "run_scheduled_report" to job store "default"
+2026-12-13 15:45:20,130 - INFO - Scheduler started
+2026-12-13 15:45:20,131 - INFO - Scheduler started with 3 jobs.
+2026-12-13 15:46:23,430 - INFO - Report generated successfully: Employee_id
+2026-12-13 15:46:52,092 - INFO - Scheduler has been shut down
